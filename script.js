@@ -82,15 +82,14 @@ function submitQuiz(event) {
 async function submitSaran(event) {
     event.preventDefault();
 
-    // Cek batas waktu 5 menit (300.000 milidetik)
     const lastSentTime = localStorage.getItem('lastSaranSentTime');
     if (lastSentTime) {
         const timePassed = Date.now() - parseInt(lastSentTime);
-        const cooldown = 5 * 60 * 1000; // 5 menit dalam milidetik
+        const cooldown = 5 * 60 * 1000;
         if (timePassed < cooldown) {
             const timeLeft = Math.ceil((cooldown - timePassed) / 60000);
             alert(`Mohon tunggu ${timeLeft} menit lagi sebelum mengirim saran baru.`);
-            return; // Hentikan eksekusi pengiriman
+            return;
         }
     }
 
