@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pembelajaran Fiqih Ibadah</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigasi -->
+    <nav class="navbar">
+        <div class="logo">Fiqih Ibadah</div>
+        <ul class="nav-links">
+            <li><a href="#" onclick="showPage('home')">Beranda</a></li>
+            <li><a href="#" onclick="showPage('profil')">Profil</a></li>
+            <li><a href="#" onclick="showPage('materi')">Materi</a></li>
+            <li><a href="#" onclick="showPage('video')">Video</a></li>
+            <li><a href="#" onclick="showPage('evaluasi')">Evaluasi</a></li>
+            <li><a href="#" onclick="showPage('kontak')">Kontak</a></li>
+        </ul>
+        <div class="hamburger" onclick="toggleMenu()">
+            <div class="line"></div>
+            <div class="line"></div>
+            <div class="line"></div>
+        </div>
+    </nav>
+
+    <!-- Halaman Muka -->
+    <section id="home" class="page active">
+        <div class="hero">
+            <div class="hero-text">
+                <h1>Selamat Datang di Pembelajaran Fiqih Ibadah</h1>
+                <p>Memahami tata cara ibadah yang benar sesuai syariat Islam untuk meraih ridha Allah SWT.</p>
+            </div>
+        </div>
+
+        <div class="container">
+            <h2 class="section-title">Gambaran Umum Pembelajaran</h2>
+            <div class="card-grid">
+                <!-- Materi Dasar -->
+                <div class="card">
+                    <img src="images/hero.png" alt="Materi Dasar Animasi" class="card-img">
+                    <h3>Materi Dasar</h3>
+                    <p>Materi ini mencakup dasar-dasar ibadah wajib sehari-hari yaitu Thaharah (bersuci), Sholat, dan
+                        Puasa. Penjelasan mencakup rukun, syarat sah, dan tata cara pelaksanaannya.</p>
+                </div>
+                <!-- Tujuan Pembelajaran -->
+                <div class="card">
+                    <img src="images/goals.png" alt="Tujuan Pembelajaran Animasi" class="card-img">
+                    <h3>Tujuan Pembelajaran</h3>
+                    <p>Tujuan dari mempelajari Fiqih Ibadah adalah agar siswa dapat memahami dan mempraktikkan ibadah
+                        dengan benar, sah, dan khusyuk sesuai tuntunan Rasulullah SAW.</p>
+                </div>
+                <!-- Evaluasi -->
+                <div class="card">
+                    <img src="images/evaluation.png" alt="Evaluasi Animasi" class="card-img">
+                    <h3>Evaluasi Pembelajaran</h3>
+                    <p>Terdapat kuis dan soal-soal latihan untuk mengukur pemahaman siswa setelah mempelajari materi
+                        Thaharah, Sholat, dan Puasa.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Profil -->
+    <section id="profil" class="page">
+        <div class="container">
+            <h2 class="section-title">Profil Mata Pelajaran</h2>
+            <div class="content-box">
+                <h3>Apa itu Fiqih Ibadah?</h3>
+                <p>Fiqih Ibadah adalah ilmu yang mempelajari hukum-hukum syariat yang berkaitan dengan perbuatan
+                    mukallaf (orang yang sudah baligh dan berakal) dalam hal ibadah mahdhah (ibadah murni) kepada Allah
+                    SWT.</p>
+
+                <h3>Ruang Lingkup</h3>
+                <p>Ruang lingkup Fiqih Ibadah yang dipelajari pada tingkat ini mencakup tiga hal utama:</p>
+                <ul>
+                    <li><strong>Thaharah:</strong> Tata cara bersuci dari hadats dan najis.</li>
+                    <li><strong>Sholat:</strong> Ibadah wajib lima waktu sehari semalam.</li>
+                    <li><strong>Puasa:</strong> Menahan diri dari makan, minum, dan hawa nafsu di bulan Ramadhan.</li>
+                </ul>
+
+                <h3>Manfaat Mempelajari Fiqih Ibadah</h3>
+                <p>Mempelajari Fiqih Ibadah memberikan manfaat yang sangat besar, di antaranya:</p>
+                <ul>
+                    <li>Memastikan ibadah yang kita lakukan sah menurut hukum Islam.</li>
+                    <li>Menghindari kesalahan dan keragu-raguan dalam beribadah.</li>
+                    <li>Meningkatkan kekhusyukan karena memahami makna dan rukun setiap gerakan/bacaan.</li>
+                    <li>Mendekatkan diri kepada Allah dengan menjalankan perintah-Nya secara tepat.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Materi -->
+    <section id="materi" class="page">
+        <div class="container">
+            <h2 class="section-title">Materi Pembelajaran</h2>
+
+            <div class="tabs">
+                <button class="tab-btn active" onclick="showTab('thaharah-tab')">Thaharah</button>
+                <button class="tab-btn" onclick="showTab('sholat-tab')">Sholat</button>
+                <button class="tab-btn" onclick="showTab('puasa-tab')">Puasa</button>
+            </div>
+
+            <!-- Tab Thaharah -->
+            <div id="thaharah-tab" class="tab-content active">
+                <img src="images/thaharah.png" alt="Thaharah" class="materi-img">
+                <h3>Pengertian Thaharah</h3>
+                <p>Thaharah secara bahasa berarti bersih dan suci dari kotoran. Secara istilah syara', thaharah adalah
+                    membersihkan diri, pakaian, dan tempat dari najis dan hadats sesuai dengan tata cara yang ditentukan
+                    syariat Islam (seperti wudhu, mandi wajib, dan tayamum).</p>
+
+                <h3>Manfaat Mengetahui Thaharah</h3>
+                <ul>
+                    <li>Menjaga kebersihan fisik dan spiritual sehari-hari.</li>
+                    <li>Sebagai syarat mutlak sahnya ibadah sholat dan tawaf.</li>
+                    <li>Mendapat kecintaan Allah, karena Allah menyukai orang-orang yang mensucikan diri (QS.
+                        Al-Baqarah: 222).</li>
+                    <li>Menjaga kesehatan tubuh dari kuman dan penyakit.</li>
+                </ul>
+            </div>
+
+            <!-- Tab Sholat -->
+            <div id="sholat-tab" class="tab-content">
+                <img src="images/sholat.png" alt="Sholat" class="materi-img">
+                <h3>Pengertian Sholat</h3>
+                <p>Sholat secara bahasa berarti doa. Secara istilah, sholat adalah serangkaian ucapan dan gerakan
+                    tertentu yang diawali dengan takbiratul ihram dan diakhiri dengan salam, dengan syarat dan rukun
+                    tertentu.</p>
+
+                <h3>Manfaat Mengetahui Sholat</h3>
+                <ul>
+                    <li>Mencegah dari perbuatan keji dan mungkar.</li>
+                    <li>Menjadi tiang agama dan pembeda antara mukmin dan kafir.</li>
+                    <li>Melatih kedisiplinan dan manajemen waktu (karena dilakukan di waktu-waktu tertentu).</li>
+                    <li>Mendapatkan ketenangan batin dan sarana komunikasi langsung dengan Sang Pencipta.</li>
+                </ul>
+            </div>
+
+            <!-- Tab Puasa -->
+            <div id="puasa-tab" class="tab-content">
+                <img src="images/puasa.png" alt="Puasa" class="materi-img">
+                <h3>Pengertian Puasa</h3>
+                <p>Puasa (Shaum) secara bahasa adalah menahan diri. Secara istilah, puasa adalah menahan diri dari
+                    makan, minum, dan segala hal yang membatalkan puasa mulai dari terbit fajar (shubuh) hingga terbenam
+                    matahari (maghrib) dengan niat karena Allah SWT.</p>
+
+                <h3>Manfaat Mengetahui Puasa</h3>
+                <ul>
+                    <li>Membentuk pribadi yang bertaqwa (muttaqin).</li>
+                    <li>Melatih kesabaran, empati, dan kepedulian terhadap fakir miskin.</li>
+                    <li>Menyehatkan sistem pencernaan dan detoksifikasi tubuh.</li>
+                    <li>Mengekang hawa nafsu dan meningkatkan spiritualitas.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video -->
+    <section id="video" class="page">
+        <div class="container">
+            <h2 class="section-title">Video Pembelajaran</h2>
+            <p class="subtitle">Klik gambar untuk memutar video materi terkait di YouTube.</p>
+
+            <div class="card-grid">
+                <!-- Video Thaharah -->
+                <div class="card video-card">
+                    <a href="https://www.youtube.com/watch?v=yeoGVPi_9AI" target="_blank">
+                        <img src="images/thaharah.png" alt="Video Thaharah" class="card-img video-thumb">
+                        <div class="play-btn">▶</div>
+                    </a>
+                    <h3>Tata Cara Wudhu & Thaharah</h3>
+                    <p>Pelajari praktik bersuci yang benar.</p>
+                </div>
+
+                <!-- Video Sholat -->
+                <div class="card video-card">
+                    <a href="https://www.youtube.com/watch?v=3uBYcivkgNY" target="_blank">
+                        <img src="images/sholat.png" alt="Video Sholat" class="card-img video-thumb">
+                        <div class="play-btn">▶</div>
+                    </a>
+                    <h3>Panduan Lengkap Sholat</h3>
+                    <p>Tutorial gerakan dan bacaan sholat.</p>
+                </div>
+
+                <!-- Video Puasa -->
+                <div class="card video-card">
+                    <a href="https://www.youtube.com/watch?v=5_fI-VY_TVQ" target="_blank">
+                        <img src="images/puasa.png" alt="Video Puasa" class="card-img video-thumb">
+                        <div class="play-btn">▶</div>
+                    </a>
+                    <h3>Fikih Puasa Ramadhan</h3>
+                    <p>Penjelasan syarat, rukun, dan batal puasa.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Evaluasi -->
+    <section id="evaluasi" class="page">
+        <div class="container">
+            <h2 class="section-title">Evaluasi Pembelajaran</h2>
+            <div class="content-box">
+                <form id="quiz-form" onsubmit="submitQuiz(event)">
+                    <div class="question">
+                        <p>1. Apa pengertian thaharah secara bahasa?</p>
+                        <label><input type="radio" name="q1" value="a" required> a. Berdoa</label><br>
+                        <label><input type="radio" name="q1" value="b"> b. Menahan diri</label><br>
+                        <label><input type="radio" name="q1" value="c"> c. Bersih dan suci</label><br>
+                        <label><input type="radio" name="q1" value="d"> d. Mengingat Allah</label>
+                    </div>
+
+                    <div class="question">
+                        <p>2. Berikut ini yang BUKAN manfaat dari sholat adalah...</p>
+                        <label><input type="radio" name="q2" value="a" required> a. Mencegah perbuatan keji dan
+                            mungkar</label><br>
+                        <label><input type="radio" name="q2" value="b"> b. Menjadi kaya raya secara instan</label><br>
+                        <label><input type="radio" name="q2" value="c"> c. Melatih kedisiplinan</label><br>
+                        <label><input type="radio" name="q2" value="d"> d. Menenangkan batin</label>
+                    </div>
+
+                    <div class="question">
+                        <p>3. Waktu dimulainya ibadah puasa adalah sejak...</p>
+                        <label><input type="radio" name="q3" value="a" required> a. Terbenam matahari</label><br>
+                        <label><input type="radio" name="q3" value="b"> b. Terbit fajar (shubuh)</label><br>
+                        <label><input type="radio" name="q3" value="c"> c. Tengah malam</label><br>
+                        <label><input type="radio" name="q3" value="d"> d. Waktu dhuha</label>
+                    </div>
+
+                    <button type="submit" class="btn">Kirim Jawaban</button>
+                </form>
+                <div id="quiz-result"
+                    style="display: none; margin-top: 20px; font-weight: bold; color: var(--primary-color);"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontak -->
+    <section id="kontak" class="page">
+        <div class="container">
+            <h2 class="section-title">Kontak & Saran</h2>
+
+            <div class="contact-grid">
+                <div class="profil-pengajar content-box">
+                    <h3>Informasi Pengajar</h3>
+                    <p><strong>Nama:</strong> Putri Sintia Bela</p>
+                    <p><strong>Email:</strong> putrisintiabela7@gmail.com</p>
+                    <p><strong>Riwayat Pendidikan:</strong> SMA IT Al-Kautsar Ranggo</p>
+                    <p><strong>Alamat:</strong> Tlogomas gang 15c, Malang</p>
+                    <p><strong>No HP:</strong> 082341479122</p>
+                </div>
+
+                <div class="saran-form content-box">
+                    <h3>Kirimkan Saran / Keluhan</h3>
+                    <form onsubmit="submitSaran(event)">
+                        <div class="form-group">
+                            <label>Nama Lengkap</label>
+                            <input type="text" required placeholder="Masukkan nama Anda">
+                        </div>
+                        <div class="form-group">
+                            <label>Email</label>
+                            <input type="email" required placeholder="Masukkan email Anda">
+                        </div>
+                        <div class="form-group">
+                            <label>No HP</label>
+                            <input type="tel" required placeholder="Contoh: 08123456789">
+                        </div>
+                        <div class="form-group">
+                            <label>Saran / Keluhan</label>
+                            <textarea rows="5" required
+                                placeholder="Tulis saran atau keluhan Anda di sini..."></textarea>
+                        </div>
+                        <button type="submit" class="btn">Kirim Saran</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Pembelajaran Fiqih Ibadah by Putri Sintia Bela.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
